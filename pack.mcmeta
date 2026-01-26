@@ -1,6 +1,12 @@
 {
-    "pack":{
-        "pack_format": 48,
-        "description": "Track each player's total playtime, to be displayed in the tab menu. By ThijquintNL."
+    "pack": {
+        "pack_format": 64,
+        "description": "Track each player's total playtime, to be displayed in the tab menu. By ThijquintNL.",
+        "min_format": 64,
+        "max_format": 9999,
+        "supported_formats": {
+            "min_inclusive": 64,
+            "max_inclusive": 9999
+        }
     }
 }
